@@ -6,12 +6,7 @@ d'un kanji, ou un kanji à partir d'un mot.
 ## État du projet
 
 Le prototype Android en Kotlin et Jetpack Compose propose un parcours jouable en
-mode démo local ; il ne se connecte pas encore à un serveur. Les énoncés des TP1,
-TP2 et TP3 ne sont pas disponibles, donc les fonctionnalités de ce prototype
-restent une interprétation des photos et informations partagées.
-
-L'ancien README fourni en référence est conservé dans
-[`docs/reference/ShareMyBook-README.md`](docs/reference/ShareMyBook-README.md).
+mode démo local ; il ne se connecte pas encore à un serveur.
 
 ## Livrables
 
@@ -20,7 +15,7 @@ L'ancien README fourni en référence est conservé dans
 - [Plan et hypothèses](docs/plan.md)
 - [APK de démonstration](release/KotobaDuel-debug.apk)
 
-**À finaliser avant la remise :** l'applicationId doit inclure l'appid et les
+**NB:** l'applicationId doit inclure l'appid et les
 deux logins selon le format `fr.enssat.kotobaduel.<login1>_<login2>`. Comme le
 projet est individuel, le login `calmereve01-ship-it` est répété ; ses tirets
 sont remplacés par des `_` pour respecter la syntaxe Android. L'APK lié est
