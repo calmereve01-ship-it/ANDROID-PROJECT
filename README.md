@@ -52,3 +52,6 @@ app/src/main/java/fr/enssat/kotobaduel/calmereve01_ship_it_calmereve01_ship_it/
 Le dépôt de données est une interface afin de pouvoir remplacer le contenu local
 par une implémentation réseau sans coupler l'interface au transport.
 
+## Auteur
+
+Mapessy Danny Thierry INFO 3
