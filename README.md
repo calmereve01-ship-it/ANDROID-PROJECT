@@ -57,14 +57,3 @@ app/src/main/java/fr/enssat/kotobaduel/calmereve01_ship_it_calmereve01_ship_it/
 Le dépôt de données est une interface afin de pouvoir remplacer le contenu local
 par une implémentation réseau sans coupler l'interface au transport.
 
-## Protocole à confirmer par observation
-
-La connexion multijoueur est volontairement différée. Les photos laissent encore
-des ambiguïtés sur le rôle du « host », le format des réponses, le timeout, et
-certains noms de messages (`Send_nudes` dans un schéma, `send_question` dans un
-autre). Le prototype ne suppose donc pas encore de contrat WebSocket.
-
-Ce projet est préparé pour le dépôt
-[calmereve01-ship-it/ANDROID-PROJECT](https://github.com/calmereve01-ship-it/ANDROID-PROJECT).
-L'encadrant doit être invité en lecture (`chatelgu` sur GitHub ou `g.chatelet`
-sur GitLab).
